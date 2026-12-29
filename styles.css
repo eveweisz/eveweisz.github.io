@@ -9,3 +9,7 @@ h1::before {
 h1::after {
   content: "⚠"
 }
+
+img {
+  width: 40%;
+}
